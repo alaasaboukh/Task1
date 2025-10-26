@@ -1,0 +1,8 @@
+/* @import "@fortawesome/fontawesome-free/css/all.min.css"; */
+@import "tailwindcss";
+
+:root {
+    --main-color:#ff2c1f;
+    --text-color:#020307;
+    --bg-color:#fff;
+}
